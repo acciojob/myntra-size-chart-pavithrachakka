@@ -1,2 +1,37 @@
 
 /* Your CSS Code here. */
+.size-chart{
+	width:100%;
+	max-width:600%;
+	border-collapse:collapse;
+	border:1px solid black;
+	text-align:center;
+}
+.size-chart th,
+.size-chart td{
+	border:1px solid black;
+	padding:10px 12px;
+}
+.size-chart thead{
+	background-color:#B84A4A;
+	color:white;
+	font-weight:bold;
+	text-align:left
+}
+.size-chart tbody td:first-child{
+	font-weight:bold;
+	text-align:left;
+}
+.size-chart tbody td{
+	text-align:right;
+}
+.size-chart tbody tr:first-child{
+	background-color:#f0d0d0;
+	color:white;
+}
+.size-chart tbody tr:nth-child(2){
+	background-color:#f9e6e6;
+}
+.size-chart tbody tr:nth-child(3){
+	background-color:#b8b2a6;
+}
